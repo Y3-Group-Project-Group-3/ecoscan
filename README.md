@@ -1,5 +1,4 @@
 >> The following is AI generated. It was prompted and edited by Chris Dunne and is accurate to the project.
->> It's also not final, there's a few things left to be completed.
 
 # EcoScan
 
@@ -21,12 +20,11 @@ Carbon-emissions figures are **estimates**, not direct measurements of the compu
 
 ## Download and run — Windows (recommended)
 
-# DO NOT FORGET THIS FOR THE LOVE OF GOD
-**Release:** `v1.0.0` (release publication pending)
+**Release:** `v1.0.0` 
 
 **Portable ZIP:** `EcoScan-v1.0.0-Windows.zip`
 
-1. Download the ZIP from the repository's **Releases** page once the release is published.
+1. Download the ZIP from the repository's **Releases** page
 2. Right-click the ZIP and select **Extract All**. Extract the *whole archive* to a normal folder, such as Documents or Desktop.
 3. Open the extracted `EcoScan` folder.
 4. Double-click `EcoScan.exe` to launch the application.
@@ -158,13 +156,3 @@ The final release should be described as **fresh-machine verified** only after t
 | Windows displays a security warning | Confirm the executable came from this project's official release. Do not disable Windows security controls. |
 
 **Platform note:** The final portable executable is intended for Windows. The source project includes limited macOS demonstration behaviour, but this Windows release is not a macOS application.
-
-## Repository and final release
-
-- **Source repository:** Add the official GitHub repository URL here.
-- **Final source version:** Tag `v1.0.0` after release validation; include its corresponding commit hash in the submission.
-- **Portable download:** Link to the published `EcoScan-v1.0.0-Windows.zip` GitHub Release asset.
-- **Login credentials:** Not applicable — EcoScan has no user login.
-
-# DO NOT FORGET THIS FOR THE LOVE OF GOD
-*This README documents the planned v1.0.0 release package. Replace the release placeholders and update the verification status once testing and publication are complete.*
